@@ -1,0 +1,19 @@
+body {
+    background-color: black;
+    overflow: hidden;
+
+}
+input {
+    background-color: black;
+    color: red;
+}
+audio {
+    background-color: black;
+    color: red;
+}
+
+#canvas {
+    display: block;
+    width: 100vw;
+    height: auto;
+}
